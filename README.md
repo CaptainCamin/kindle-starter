@@ -87,7 +87,7 @@ for a changed release. It does not build a historical repository of prior versio
 5. Add the repository once, then run these commands separately in the Kindle search bar:
 
 ```text
-;kpm add-repo https://tinyurl.com/ko-setup
+;kpm add-repo kpm.koreader.download
 ;kpm update
 ;kpm install kindle-starter
 ```
